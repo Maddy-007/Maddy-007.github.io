@@ -1,5 +1,4 @@
 # Maddy-007.github.io
-<!DOCTYPE html>
 
 <html lang="en">
 <head>
